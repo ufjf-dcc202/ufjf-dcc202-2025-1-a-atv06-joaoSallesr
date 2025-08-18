@@ -16,6 +16,13 @@ h1{
     margin: 20px auto;
 }
 
+#restantes {
+    text-align: center;
+    color: darkgoldenrod;
+    font-size: 24px;
+    margin-top: 20px;
+}
+
 .celula {
     width: 80px;
     height: 80px;
@@ -44,3 +51,4 @@ h1{
 .selecionado {
     border: 4px solid darkgoldenrod;
 }
+

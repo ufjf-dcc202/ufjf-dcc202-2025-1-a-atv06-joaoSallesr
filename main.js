@@ -1,7 +1,13 @@
-import { inicializarTabuleiro } from './logica.js';
+import { inicializarTabuleiro, contarPecas } from './logica.js';
 import { criarTabuleiro } from './interface.js';
 
-let tabuleiro = inicializarTabuleiro();
-let selecionada = null;
+const tabuleiro = inicializarTabuleiro();
 
-criarTabuleiro(tabuleiro);
+function atualizarContador() {
+    const restantes = document.querySelector("#restantes");
+    const pecasRestantes = contarPecas(tabuleiro);
+    restantes.textContent = `Peças restantes: ${pecasRestantes}`;
+}
+
+criarTabuleiro(tabuleiro, atualizarContador);
+atualizarContador();
