@@ -1,0 +1,42 @@
+* {
+    background-color: #333;
+}
+
+h1{
+    text-align:center;
+    font-size: 100px;
+    color:darkgoldenrod;
+}
+
+#tabuleiro {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: repeat(7, 80px);
+    gap: 2px;
+    margin: 20px auto;
+}
+
+.celula {
+    width: 80px;
+    height: 80px;
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.peca {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color:cadetblue;
+}
+
+.vazio {
+    background-color: #333;
+}
+
+.invalido {
+    background-color: transparent;
+    border: none;
+}
